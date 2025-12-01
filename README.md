@@ -1,5 +1,7 @@
-<img width="1112" height="665" alt="image" src="https://github.com/user-attachments/assets/3c65459f-b6c4-4208-967b-6b17dcf5fe70" />
-<img width="1114" height="664" alt="image" src="https://github.com/user-attachments/assets/aef4c1b7-c38d-4ccc-b1c4-6a3a165c3d1c" />
+<img width="983" height="596" alt="image" src="https://github.com/user-attachments/assets/ddef096e-1568-4bcd-8a0b-0d3883feab79" />
+
+<img width="969" height="590" alt="image" src="https://github.com/user-attachments/assets/929e43dc-58fc-4314-8d1f-51d2d8a879ca" />
+
 📊 Insurance Claims & Risk Analysis – Power BI Dashboard
 📌 Project Overview
 
